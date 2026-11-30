@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Navidad en Alsacia · 17–21 dic 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0d1424; --night2:#141d33; --card:#18223b; --ink:#f4efe6; --muted:#a9b0c2;
+  --gold:#d9b46a; --gold2:#f1d79c; --red:#b8423a; --line:rgba(255,255,255,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--ink);font:15.5px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+
+/* snow */
+.snow{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.snow i{position:absolute;top:-10px;width:4px;height:4px;border-radius:50%;background:#fff;opacity:.55;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(30px,105vh,0)}}
+@media (prefers-reduced-motion:reduce){.snow{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:92vh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.hero svg.art{position:absolute;inset:0;width:100%;height:100%}
+.hero .inner{position:relative;z-index:2;max-width:1000px;margin:0 auto;width:100%;padding:0 24px 64px}
+.kicker{letter-spacing:.32em;text-transform:uppercase;font-size:12px;color:var(--gold2);font-weight:600}
+.hero h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(52px,10vw,112px);line-height:.92;margin:14px 0 18px;letter-spacing:-.01em}
+.hero h1 em{color:var(--gold2)}
+.hero p.lede{max-width:560px;color:#d6dae5;font-size:17px;margin:0 0 28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px}
+.fact{border:1px solid rgba(241,215,156,.35);background:rgba(13,20,36,.55);backdrop-filter:blur(6px);padding:9px 15px;border-radius:999px;font-size:13.5px}
+.fact b{color:var(--gold2);font-weight:600}
+#countdown b{font-variant-numeric:tabular-nums}
+
+/* nav */
+nav.days{position:sticky;top:0;z-index:5;background:rgba(13,20,36,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.days .in{max-width:1000px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;padding:10px 18px;scrollbar-width:none}
+nav.days a{flex:0 0 auto;text-decoration:none;font-size:13px;padding:7px 13px;border-radius:999px;color:var(--muted);white-space:nowrap}
+nav.days a:hover{color:var(--ink);background:rgba(255,255,255,.06)}
+nav.days a b{color:var(--gold2);font-weight:600;margin-right:5px}
+
+main{position:relative;z-index:2;max-width:1000px;margin:0 auto;padding:0 18px 90px}
+
+
+/* day */
+.day{padding-top:64px;scroll-margin-top:56px}
+.banner{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:21/8;min-height:210px;border:1px solid var(--line)}
+.banner svg{position:absolute;inset:0;width:100%;height:100%}
+.banner .cap{position:absolute;left:0;right:0;bottom:0;padding:26px 28px 22px;background:linear-gradient(transparent,rgba(8,12,24,.85))}
+.banner .num{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold2);font-weight:600}
+.banner h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(30px,5vw,46px);line-height:1.02;margin:6px 0 0}
+.daybar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:16px 2px 6px}
+.daybar .sum{color:var(--muted);font-size:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:13.5px;padding:10px 16px;border-radius:999px;background:var(--gold);color:#1a1408;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--gold2);border:1px solid rgba(217,180,106,.5)}
+
+.timeline{list-style:none;margin:18px 0 0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:62px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--gold),rgba(217,180,106,.08))}
+.stop{display:grid;grid-template-columns:52px 1fr;gap:22px;padding:10px 0}
+.time{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;color:var(--gold2);font-size:14px;padding-top:15px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px 18px}
+.card::before{content:"";position:absolute;left:-15px;top:20px;width:9px;height:9px;border-radius:50%;background:var(--night);border:2px solid var(--gold)}
+.card.drive{background:transparent;border-style:dashed}
+.card.drive::before{border-color:var(--muted)}
+.card.hi{background:linear-gradient(135deg,#2a2236,#1d2238);border-color:rgba(217,180,106,.35)}
+.card h3{margin:0;font-size:16.5px;font-weight:600}
+.card .tag{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--gold2);margin-bottom:3px}
+.card p{margin:5px 0 0;color:var(--muted);font-size:14.2px}
+.card .warn{color:#f0b3a6}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}
+.links a,.links span{font-size:12.5px;text-decoration:none;padding:5px 10px;border-radius:999px;border:1px solid var(--line);color:var(--ink);background:rgba(255,255,255,.03);display:inline-flex;gap:6px;align-items:center}
+.links a:hover{border-color:rgba(217,180,106,.6)}
+.links svg{width:13px;height:13px}
+@media(max-width:560px){.timeline::before{left:46px}.stop{grid-template-columns:38px 1fr;gap:18px}.time{font-size:13px}}
+
+/* route table */
+.route{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.route h3{margin:0;padding:14px 18px;font-size:15px;border-bottom:1px solid var(--line)}
+.route table{width:100%;border-collapse:collapse;font-size:13.8px}
+.route td{padding:10px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+.route tr:last-child td{border:none}
+.route td:first-child{color:var(--gold2);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.route td:nth-child(2){font-weight:600;white-space:nowrap}
+.route td:last-child{color:var(--muted)}
+
+/* hotels */
+.hotels{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:20px}
+.hotel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.hotel .d{font-size:12px;color:var(--gold2);letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.hotel h3{margin:5px 0 4px;font-family:"Cormorant Garamond",serif;font-size:22px;font-weight:600;line-height:1.1}
+.hotel p{margin:0;color:var(--muted);font-size:13.5px}
+h2.sec{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:40px;margin:80px 0 4px}
+.secsub{color:var(--muted);margin:0}
+footer{text-align:center;color:var(--muted);font-size:12.5px;padding:40px 18px 60px;border-top:1px solid var(--line);position:relative;z-index:2}
+@media(max-width:600px){.banner{aspect-ratio:auto;height:220px}.route td:nth-child(2){white-space:normal}}.lang{position:absolute;top:18px;right:18px;z-index:3;display:flex;gap:4px}.lang a{font-size:12.5px;font-weight:600;letter-spacing:.08em;text-decoration:none;padding:6px 11px;border-radius:999px;border:1px solid rgba(241,215,156,.4);color:var(--gold2);background:rgba(13,20,36,.55)}.lang a.on{background:var(--gold);color:#1a1408;border-color:var(--gold)}
+</style>
+</head>
+<body>
+<div class="snow" id="snow" aria-hidden="true"></div>
+
+<header class="hero">
+  <div class="lang"><a href="./" class="on" hreflang="es">ES</a><a href="nl/" class="" hreflang="nl">NL</a></div>
+  <!-- Original illustration: Alsatian village at night -->
+  <svg class="art" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070b17"/><stop offset=".6" stop-color="#16203d"/><stop offset="1" stop-color="#2a2a4a"/></linearGradient>
+      <radialGradient id="moon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6dc"/><stop offset=".6" stop-color="#f1d79c" stop-opacity=".5"/><stop offset="1" stop-color="#f1d79c" stop-opacity="0"/></radialGradient>
+      <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".55"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient>
+      <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#0d1424" stop-opacity="0"/><stop offset="1" stop-color="#0d1424"/></linearGradient>
+      <pattern id="win" width="22" height="26" patternUnits="userSpaceOnUse"><rect x="5" y="6" width="10" height="13" rx="1.5" fill="#ffc96b"/></pattern>
+    </defs>
+    <rect width="1440" height="900" fill="url(#sky)"/>
+    <g fill="#fff" opacity=".7">
+      <circle cx="120" cy="90" r="1.2"/><circle cx="260" cy="160" r="1"/><circle cx="410" cy="70" r="1.4"/><circle cx="590" cy="130" r="1"/><circle cx="760" cy="60" r="1.2"/><circle cx="930" cy="150" r="1"/><circle cx="1240" cy="80" r="1.3"/><circle cx="1360" cy="170" r="1"/><circle cx="1050" cy="40" r="1"/><circle cx="330" cy="240" r=".9"/><circle cx="1180" cy="230" r=".9"/>
+    </g>
+    <circle cx="1130" cy="190" r="150" fill="url(#moon)"/><circle cx="1130" cy="190" r="46" fill="#fff4d6"/>
+    <path d="M0 560 Q240 470 480 520 T960 500 T1440 470 V900 H0Z" fill="#1c2645"/>
+    <path d="M0 610 Q300 560 620 600 T1440 560 V900 H0Z" fill="#202b4d"/>
+    <!-- cathedral spire silhouette -->
+    <g fill="#141c35"><rect x="1010" y="330" width="70" height="300"/><path d="M1020 330 L1045 170 L1070 330Z"/><rect x="1040" y="140" width="10" height="40"/><rect x="960" y="430" width="60" height="200"/></g>
+    <!-- half-timbered houses -->
+    <g>
+      <g transform="translate(70 470)"><path d="M0 120 L80 20 L160 120Z" fill="#7b2d2a"/><rect x="10" y="120" width="140" height="200" fill="#e9d9b8"/><path d="M10 160 H150 M10 220 H150 M45 120 V320 M115 120 V320 M10 160 L45 220 M150 160 L115 220" stroke="#4a2a1d" stroke-width="7" fill="none"/><rect x="58" y="175" width="44" height="34" fill="#ffc96b"/><rect x="58" y="250" width="44" height="34" fill="#ffc96b"/></g>
+      <g transform="translate(250 420)"><path d="M0 140 L95 10 L190 140Z" fill="#2f4a3a"/><rect x="10" y="140" width="170" height="240" fill="#f0c98a"/><path d="M10 190 H180 M10 260 H180 M60 140 V380 M130 140 V380 M60 190 L130 260 M130 190 L60 260" stroke="#4a2a1d" stroke-width="7" fill="none"/><rect x="20" y="200" width="30" height="50" fill="#ffc96b"/><rect x="140" y="200" width="30" height="50" fill="#ffc96b"/><rect x="72" y="290" width="46" height="60" fill="#ffc96b"/></g>
+      <g transform="translate(460 490)"><path d="M0 110 L70 15 L140 110Z" fill="#8f3b2f"/><rect x="10" y="110" width="120" height="200" fill="#c9d6e3"/><path d="M10 150 H130 M10 210 H130 M70 110 V310" stroke="#3d2a20" stroke-width="7" fill="none"/><rect x="22" y="160" width="36" height="40" fill="#ffc96b"/><rect x="82" y="220" width="36" height="40" fill="#ffc96b"/></g>
+      <g transform="translate(620 450)"><path d="M0 130 L100 0 L200 130Z" fill="#5a2f4a"/><rect x="10" y="130" width="180" height="250" fill="#e6b4a0"/><path d="M10 185 H190 M10 255 H190 M70 130 V380 M130 130 V380 M10 185 L70 255 M190 185 L130 255" stroke="#432519" stroke-width="7" fill="none"/><rect x="82" y="195" width="36" height="50" fill="#ffc96b"/><rect x="22" y="270" width="36" height="45" fill="#ffc96b"/><rect x="142" y="270" width="36" height="45" fill="#ffc96b"/></g>
+      <g transform="translate(1180 480)"><path d="M0 120 L90 10 L180 120Z" fill="#7b2d2a"/><rect x="10" y="120" width="160" height="220" fill="#efe0c0"/><path d="M10 170 H170 M10 235 H170 M60 120 V340 M120 120 V340" stroke="#4a2a1d" stroke-width="7" fill="none"/><rect x="72" y="180" width="36" height="45" fill="#ffc96b"/><rect x="20" y="248" width="30" height="42" fill="#ffc96b"/><rect x="130" y="248" width="30" height="42" fill="#ffc96b"/></g>
+    </g>
+    <!-- snow on roofs -->
+    <g fill="#f4f6fb" opacity=".95"><path d="M70 590 L150 490 L230 590 L218 590 L150 506 L82 590Z"/><path d="M250 560 L345 430 L440 560 L428 560 L345 446 L262 560Z"/><path d="M460 600 L530 505 L600 600 L589 600 L530 520 L471 600Z"/><path d="M620 580 L720 450 L820 580 L808 580 L720 466 L632 580Z"/><path d="M1180 600 L1270 490 L1360 600 L1348 600 L1270 505 L1192 600Z"/></g>
+    <!-- string lights -->
+    <path d="M0 640 Q200 700 420 650 T860 660 T1440 640" stroke="#3a3020" stroke-width="2" fill="none"/>
+    <g fill="#ffd27f"><circle cx="60" cy="660" r="5"/><circle cx="160" cy="680" r="5"/><circle cx="260" cy="684" r="5"/><circle cx="360" cy="664" r="5"/><circle cx="470" cy="648" r="5"/><circle cx="580" cy="656" r="5"/><circle cx="690" cy="668" r="5"/><circle cx="800" cy="664" r="5"/><circle cx="910" cy="652" r="5"/><circle cx="1030" cy="646" r="5"/><circle cx="1150" cy="652" r="5"/><circle cx="1270" cy="648" r="5"/><circle cx="1390" cy="642" r="5"/></g>
+    <!-- tree -->
+    <g transform="translate(880 520)"><path d="M60 0 L120 110 H0Z M60 50 L135 180 H-15Z M60 110 L150 260 H-30Z" fill="#1f4a36"/><rect x="50" y="260" width="20" height="30" fill="#4a2a1d"/><circle cx="60" cy="-4" r="9" fill="#ffd27f"/><g fill="#d9534a"><circle cx="40" cy="90" r="5"/><circle cx="85" cy="150" r="5"/><circle cx="30" cy="210" r="5"/><circle cx="100" cy="230" r="5"/></g><g fill="#ffd27f"><circle cx="75" cy="80" r="4"/><circle cx="45" cy="160" r="4"/><circle cx="70" cy="215" r="4"/></g></g>
+    <circle cx="940" cy="700" r="220" fill="url(#glow)"/>
+    <rect width="1440" height="900" fill="url(#fade)"/>
+  </svg>
+  <div class="inner">
+    <div class="kicker">17 — 21 diciembre 2026</div>
+    <h1>Navidad<br>en <em>Alsacia</em></h1>
+    <p class="lede">Castillos, casas de entramado, mercados navideños a la luz de las velas, un día en Europa-Park y fondue a 1.722 metros en Verbier.</p>
+    <div class="facts">
+      <span class="fact"><b>7</b> personas · Max desde el 19</span>
+      <span class="fact"><b>5</b> días · <b>4</b> hoteles</span>
+      <span class="fact" id="countdown"></span>
+    </div>
+  </div>
+</header>
+
+<nav class="days"><div class="in" id="nav"></div></nav>
+
+<main>
+
+  <div id="days"></div>
+
+  <h2 class="sec">Dónde dormimos</h2>
+  <p class="secsub">Cuatro hoteles, del Franco Condado a la Selva Negra.</p>
+  <div class="hotels" id="hotels"></div>
+</main>
+
+<footer>
+  Programa para el grupo · Tiempos de viaje aproximados (sin tráfico); abre la ruta en Google Maps para el tiempo real.<br>
+  Ilustraciones originales. <span id="upd"></span>
+</footer>
+
+<script>
+const IG = t => `https://www.instagram.com/explore/tags/${encodeURIComponent(t)}/`;
+const MAP = q => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+const ROUTE = (pts) => {
+  const o = pts[0], d = pts[pts.length-1], w = pts.slice(1,-1);
+  return `https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=${encodeURIComponent(o)}&destination=${encodeURIComponent(d)}` + (w.length ? `&waypoints=${encodeURIComponent(w.join('|'))}` : '');
+};
+
+/* Day banners: original SVG illustrations */
+const ART = {
+  rhone: `<svg viewBox="0 0 1000 380" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="a1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3b27a"/><stop offset=".55" stop-color="#c46d5e"/><stop offset="1" stop-color="#4a3155"/></linearGradient></defs><rect width="1000" height="380" fill="url(#a1)"/><circle cx="780" cy="150" r="54" fill="#ffe2b0" opacity=".9"/><path d="M0 250 Q200 190 420 230 T1000 200 V380 H0Z" fill="#7a4a62"/><path d="M0 290 Q260 250 520 280 T1000 260 V380 H0Z" fill="#4c3456"/><g fill="#2c2340"><path d="M90 300 q8-70 16 0z"/><path d="M130 305 q9-90 18 0z"/><path d="M170 300 q8-70 16 0z"/><path d="M820 290 q8-80 16 0z"/><path d="M860 296 q9-95 18 0z"/></g><g fill="#2c2340"><rect x="430" y="170" width="150" height="120"/><rect x="410" y="140" width="40" height="150"/><rect x="560" y="130" width="40" height="160"/><path d="M405 140 L430 100 L455 140Z M555 130 L580 88 L605 130Z"/><g fill="#ffc96b"><rect x="470" y="200" width="14" height="20"/><rect x="510" y="200" width="14" height="20"/><rect x="575" y="170" width="10" height="16"/></g></g><path d="M0 340 Q300 320 600 345 T1000 330" stroke="#ffd9a8" stroke-width="3" fill="none" opacity=".5"/></svg>`,
+  strasbourg: `<svg viewBox="0 0 1000 380" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="a2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1330"/><stop offset="1" stop-color="#2d2b55"/></linearGradient></defs><rect width="1000" height="380" fill="url(#a2)"/><g fill="#141a38"><rect x="640" y="90" width="80" height="250"/><path d="M650 90 L680 -20 L710 90Z"/><rect x="590" y="170" width="60" height="170"/><rect x="720" y="170" width="60" height="170"/></g><g fill="#ffc96b" opacity=".85"><circle cx="680" cy="150" r="16"/></g><g><path d="M40 260 L110 180 L180 260Z" fill="#8e3a30"/><rect x="50" y="260" width="120" height="120" fill="#ead8b5"/><path d="M50 300 H170 M90 260 V380 M130 260 V380" stroke="#4a2a1d" stroke-width="6"/><path d="M200 240 L280 150 L360 240Z" fill="#355a44"/><rect x="210" y="240" width="140" height="140" fill="#efc78c"/><path d="M210 290 H350 M260 240 V380 M300 240 V380 M260 290 L300 340 M300 290 L260 340" stroke="#4a2a1d" stroke-width="6"/><path d="M380 270 L440 200 L500 270Z" fill="#6b2f4a"/><rect x="388" y="270" width="104" height="110" fill="#e4b6a2"/><path d="M388 310 H492 M440 270 V380" stroke="#4a2a1d" stroke-width="6"/><g fill="#ffc96b"><rect x="104" y="270" width="18" height="22"/><rect x="270" y="300" width="22" height="28"/><rect x="400" y="320" width="20" height="24"/><rect x="460" y="320" width="20" height="24"/></g></g><path d="M0 352 H1000 V380 H0Z" fill="#1d3a5a"/><path d="M820 350 h120 l-15 14 h-90z" fill="#e8ecf5"/><rect x="845" y="338" width="70" height="12" rx="3" fill="#8fb0d8"/><g fill="#fff" opacity=".6"><circle cx="120" cy="60" r="1.4"/><circle cx="300" cy="40" r="1"/><circle cx="470" cy="90" r="1.2"/><circle cx="880" cy="70" r="1.3"/></g></svg>`,
+  colmar: `<svg viewBox="0 0 1000 380" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="a3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2550"/><stop offset="1" stop-color="#55456e"/></linearGradient><linearGradient id="w3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3d6b"/><stop offset="1" stop-color="#0e1630"/></linearGradient></defs><rect width="1000" height="380" fill="url(#a3)"/><g><rect x="60" y="120" width="130" height="160" fill="#f2d08a"/><path d="M50 120 L125 40 L200 120Z" fill="#8e3a30"/><rect x="200" y="100" width="120" height="180" fill="#9cc3d5"/><path d="M192 100 L260 20 L328 100Z" fill="#3c5a48"/><rect x="330" y="130" width="110" height="150" fill="#e9a68d"/><path d="M322 130 L385 60 L448 130Z" fill="#6b2f4a"/><rect x="560" y="110" width="140" height="170" fill="#c7d8a6"/><path d="M552 110 L630 30 L708 110Z" fill="#8e3a30"/><rect x="710" y="130" width="120" height="150" fill="#f0c4d0"/><path d="M702 130 L770 55 L838 130Z" fill="#3c5a48"/><rect x="840" y="115" width="130" height="165" fill="#f2d08a"/><path d="M832 115 L905 40 L978 115Z" fill="#6b2f4a"/><g stroke="#4a2a1d" stroke-width="5" fill="none"><path d="M60 170 H190 M125 120 V280 M200 160 H320 M260 100 V280 M330 180 H440 M560 165 H700 M630 110 V280 M710 180 H830 M840 170 H970 M905 115 V280"/></g><g fill="#ffc96b"><rect x="80" y="190" width="26" height="30"/><rect x="145" y="190" width="26" height="30"/><rect x="225" y="180" width="22" height="30"/><rect x="275" y="180" width="22" height="30"/><rect x="580" y="185" width="28" height="32"/><rect x="650" y="185" width="28" height="32"/><rect x="860" y="190" width="26" height="30"/><rect x="925" y="190" width="26" height="30"/></g></g><rect y="280" width="1000" height="100" fill="url(#w3)"/><g opacity=".35"><rect x="60" y="290" width="130" height="40" fill="#f2d08a"/><rect x="560" y="290" width="140" height="40" fill="#c7d8a6"/><rect x="840" y="290" width="130" height="40" fill="#f2d08a"/></g><path d="M440 330 q60 -14 120 0 l-10 12 h-100z" fill="#5a3a2a"/><g fill="#ffd27f"><circle cx="40" cy="105" r="4"/><circle cx="210" cy="90" r="4"/><circle cx="450" cy="118" r="4"/><circle cx="545" cy="100" r="4"/><circle cx="845" cy="104" r="4"/></g></svg>`,
+  park: `<svg viewBox="0 0 1000 380" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="a4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb4dc"/><stop offset="1" stop-color="#e6eef7"/></linearGradient></defs><rect width="1000" height="380" fill="url(#a4)"/><path d="M0 300 Q250 260 500 290 T1000 270 V380 H0Z" fill="#f6f8fc"/><path d="M40 300 C140 60 220 60 300 220 S440 40 520 200 S620 260 660 300" stroke="#c0392b" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M40 300 C140 60 220 60 300 220 S440 40 520 200 S620 260 660 300" stroke="#3a2a2a" stroke-width="2" stroke-dasharray="4 14" fill="none" transform="translate(0 12)"/><g stroke="#55607a" stroke-width="3"><path d="M150 112 V300 M230 120 V300 M300 220 V300 M440 92 V300 M520 200 V300"/></g><g transform="translate(720 120)"><circle cx="110" cy="110" r="100" fill="none" stroke="#2f4e86" stroke-width="6"/><g stroke="#2f4e86" stroke-width="2"><path d="M110 10 V210 M10 110 H210 M39 39 L181 181 M181 39 L39 181"/></g><g fill="#d9534a"><circle cx="110" cy="10" r="11"/><circle cx="210" cy="110" r="11"/><circle cx="110" cy="210" r="11"/><circle cx="10" cy="110" r="11"/></g><g fill="#f1c40f"><circle cx="181" cy="39" r="10"/><circle cx="181" cy="181" r="10"/><circle cx="39" cy="181" r="10"/><circle cx="39" cy="39" r="10"/></g><path d="M90 220 L110 120 L130 220Z" fill="#2f4e86"/></g><g fill="#fff" opacity=".85"><ellipse cx="160" cy="60" rx="60" ry="16"/><ellipse cx="620" cy="80" rx="70" ry="18"/></g></svg>`,
+  alps: `<svg viewBox="0 0 1000 380" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="a5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f7bd0"/><stop offset="1" stop-color="#bcd6f2"/></linearGradient></defs><rect width="1000" height="380" fill="url(#a5)"/><circle cx="830" cy="80" r="36" fill="#fff8e0"/><path d="M0 260 L160 90 L260 190 L380 50 L520 210 L640 110 L780 230 L900 120 L1000 200 V380 H0Z" fill="#6f88b0"/><path d="M160 90 L200 132 L180 128 L160 150 L138 124 L120 132Z M380 50 L430 108 L405 104 L380 128 L356 100 L330 108Z M640 110 L680 150 L660 146 L640 166 L620 142 L600 150Z M900 120 L935 158 L915 154 L900 172 L882 150 L866 156Z" fill="#fff"/><path d="M0 300 Q250 240 500 280 T1000 250 V380 H0Z" fill="#f7f9fd"/><g fill="#2c4a3a"><path d="M80 300 l18-50 18 50z"/><path d="M110 305 l22-62 22 62z"/><path d="M860 290 l18-50 18 50z"/><path d="M890 296 l22-62 22 62z"/></g><g transform="translate(470 230)"><path d="M0 50 L60 0 L120 50Z" fill="#fff"/><path d="M6 50 L60 6 L114 50" fill="none" stroke="#5a3a2a" stroke-width="5"/><rect x="12" y="50" width="96" height="60" fill="#7a4a2a"/><rect x="32" y="66" width="18" height="18" fill="#ffc96b"/><rect x="70" y="66" width="18" height="18" fill="#ffc96b"/><rect x="52" y="88" width="16" height="22" fill="#3a2414"/></g><path d="M280 320 q90-40 180-10" stroke="#9fb6d6" stroke-width="3" fill="none" stroke-dasharray="8 8"/><g fill="#22314f"><circle cx="300" cy="306" r="5"/><path d="M296 312 l-10 14 M300 312 l6 14" stroke="#22314f" stroke-width="3"/></g></svg>`
+};
+
+const ICON = {
+  pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>',
+  ig:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
+  tel:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>',
+  car:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 16h14l-1.5-6h-11z"/><circle cx="7.5" cy="17" r="1.5"/><circle cx="16.5" cy="17" r="1.5"/></svg>',
+  web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>'
+};
+
+const DAYS = [
+ { id:"jue-17", date:"Jueves 17 dic", title:"Del Mediterráneo al Franco Condado", art:"rhone",
+   sum:"≈ 8 h al volante, con parada para comer en el valle del Ródano",
+   route:["Mandelieu-la-Napoule, France","Château de Massillan, Uchaux","Château de la Dame Blanche, Geneuille"],
+   stops:[
+    {t:"09:00", k:"drive", h:"Salida de Mandelieu", p:"A8 y A7 hacia el norte, ≈ 3 h hasta el valle del Ródano."},
+    {t:"13:00", tag:"Comida · por elegir", h:"Château de Massillan o Château de Fontager", p:"Massillan está solicitado para 7 personas; si no confirma, la alternativa.", map:"Château de Massillan, Uchaux", ig:"chateaudemassillan"},
+    {t:"15:00", k:"drive", h:"Hacia Geneuille", p:"≈ 4 h por la A7 y la A36, pasando Lyon y Besanzón."},
+    {t:"20:00", k:"hi", tag:"Cena en el castillo", h:"Château de la Dame Blanche", p:"Cena sencilla a la carta para 7. Noche en 1 Prestige + 2 Charme (con cama supletoria).", map:"Château de la Dame Blanche, Geneuille", tel:"+33 3 81 57 64 64", ig:"chateaudeladameblanche"}
+   ]},
+ { id:"vie-18", date:"Viernes 18 dic", title:"Riquewihr y Estrasburgo de noche", art:"strasbourg",
+   sum:"El pueblo más bonito de Alsacia y la capital de la Navidad",
+   route:["Château de la Dame Blanche, Geneuille","Riquewihr","Strasbourg Cathedral","Domaine du Landsberg, Barr"],
+   stops:[
+    {t:"08:00", k:"drive", h:"Desayuno y salida", p:"≈ 2 h hasta Riquewihr."},
+    {t:"10:00", tag:"Paseo", h:"Riquewihr", p:"Casas de entramado, la puerta del Dolder y el mercado navideño entre viñedos.", map:"Dolder, Riquewihr", ig:"riquewihr"},
+    {t:"12:00", tag:"Comida", h:"À la Couronne", p:"13 rue de la Couronne · tarte flambée. Servicio continuo: si no hay reserva, se va sin más.", map:"À la Couronne, 13 rue de la Couronne, Riquewihr", tel:"+33 3 89 49 02 12"},
+    {t:"12:50", k:"drive", h:"Rumbo a Estrasburgo", p:"≈ 1 h. Aparcar cerca de la catedral."},
+    {t:"14:00", k:"hi", tag:"En barco", h:"Batorama · Red Tour", p:"14:00–15:15 por la Petite France y el barrio europeo. Embarque: Place du Marché aux Poissons.", map:"Batorama, Place du Marché aux Poissons, Strasbourg", ig:"batorama"},
+    {t:"15:00", tag:"Mercados", h:"Christkindelsmärik", p:"Catedral, Place Kléber y el gran abeto. Las luces se encienden hacia las 16:45.", map:"Place Kléber, Strasbourg", ig:"christkindelsmarik"},
+    {t:"19:00", tag:"Cena", h:"Chez Yvonne", p:"10 rue du Sanglier · la choucroute clásica de Estrasburgo.", map:"Chez Yvonne, 10 rue du Sanglier, Strasbourg", ig:"strasbourg"},
+    {t:"21:30", k:"drive", h:"A Barr · Domaine du Landsberg", p:"≈ 40 min por la A35."}
+   ]},
+ { id:"sab-19", date:"Sábado 19 dic", title:"Colmar, Kaysersberg y la Selva Negra", art:"colmar",
+   sum:"Petite Venise, ruinas de castillo y cruzar el Rin · Max se une",
+   route:["Domaine du Landsberg, Barr","Petite Venise, Colmar","Kaysersberg","Bord'eau, Colmar","Kirchers Park Hotel, Endingen am Kaiserstuhl"],
+   stops:[
+    {t:"09:00", k:"drive", h:"Desayuno y salida", p:"≈ 40 min hasta Colmar."},
+    {t:"10:00", tag:"Paseo", h:"Colmar", p:"Los mercados navideños y la Petite Venise, con sus casas de colores sobre el canal.", map:"Petite Venise, Colmar", ig:"colmar"},
+    {t:"12:10", k:"drive", h:"A Kaysersberg", p:"≈ 15 min."},
+    {t:"12:30", tag:"Comida", h:"Au Lion d'Or", p:"66 rue du Général-de-Gaulle, Kaysersberg.", map:"Au Lion d'Or, 66 rue du Général de Gaulle, Kaysersberg", tel:"+33 3 89 48 70 63"},
+    {t:"14:00", tag:"Paseo", h:"Kaysersberg", p:"Subir al castillo en ruinas, el puente fortificado sobre el Weiss y el mercado. Hacia las 16:30, vuelta a Colmar.", map:"Château de Kaysersberg", ig:"kaysersberg"},
+    {t:"19:00", k:"hi", tag:"Cena · 9 personas", h:"Bord'eau", p:"17 rue de la Poissonnerie, Colmar.", map:"Bord'eau, 17 rue de la Poissonnerie, Colmar"},
+    {t:"21:00", k:"drive", h:"A Kirchers Park, Alemania", p:"≈ 35 min cruzando el Rin hasta Endingen am Kaiserstuhl. Noche 1 de 2."}
+   ]},
+ { id:"dom-20", date:"Domingo 20 dic", title:"Europa-Park y termas", art:"park",
+   sum:"Dos planes, dos coches: montañas rusas o saunas",
+   route:["Kirchers Park Hotel, Endingen am Kaiserstuhl","Europa-Park, Rust"],
+   stops:[
+    {t:"09:00", tag:"Mañana", h:"Desayuno en Kirchers Park", p:"Después nos separamos en dos coches."},
+    {t:"10:30", k:"hi", tag:"Plan A · 8 entradas", h:"Europa-Park, Rust", p:"Max lleva al grupo (≈ 25 min). Abierto de 11:00 hasta al menos las 19:00. Entradas en PDF: en el móvil o impresas.", map:"Europa-Park, Rust", ig:"europapark", web:"https://www.europapark.de/"},
+    {t:"10:30", tag:"Plan B · Julius", h:"Vita Classica, Bad Krozingen", p:"≈ 40 min. Baños termales y paraíso de saunas (10:00–23:00, sauna sin bañador).", map:"Vita Classica Therme, Bad Krozingen", ig:"vitaclassica"},
+    {t:"19:30", tag:"Noche", h:"Cena todos juntos", p:"De vuelta en Kirchers Park, cena y noche 2.", map:"Kirchers Park Hotel, Endingen am Kaiserstuhl", tel:"+49 7642 9190"}
+   ]},
+ { id:"lun-21", date:"Lunes 21 dic", title:"Fondue a 1.722 m en Verbier", art:"alps",
+   sum:"Los Alpes suizos · Leonor vuelve a Mandelieu por el Gran San Bernardo",
+   route:["Kirchers Park Hotel, Endingen am Kaiserstuhl","Basel","Bern","Lausanne","Martigny","Verbier"],
+   stops:[
+    {t:"07:00", k:"drive", h:"Salida hacia Suiza", p:"Basilea, Berna, Lausana, Martigny y Le Châble, ≈ 4½ h. Últimos 20 min de carretera de montaña. Viñeta suiza y neumáticos de invierno."},
+    {t:"11:30", tag:"Llegada", h:"Verbier", p:"Aparcamiento público. Julius, Max y Eva salen a esquiar desde Médran.", map:"Médran, Verbier", ig:"verbier"},
+    {t:"12:30", k:"hi", tag:"Comida · 9 personas · confirmado", h:"Chez Dany", p:"Hameau de Clambin 10, a 1.722 m, famoso por su fondue. Grupo de Leonor: 15 min a pie desde la parada La Tinte (Chemin de Clambin), con calzado para nieve; no se llega en coche. Los esquiadores llegan por la pista.", map:"Chez Dany, Clambin, Verbier", tel:"+41 27 771 25 24", ig:"chezdany"},
+    {t:"15:00", k:"hi", tag:"Vuelta a casa", h:"Leonor regresa a Mandelieu", p:"≈ 5½ h por el túnel del Gran San Bernardo, Aosta y la costa ligur. Llegada hacia las 20:45 — ver la ruta abajo.", route:["Verbier","Grand Saint Bernard Tunnel","Aosta","Savona","Mandelieu-la-Napoule"]},
+    {t:"16:30", tag:"Tarde", h:"Esquí hasta el cierre", p:"Julius, Max y Eva siguen esquiando; esta noche, Verbier o Cervinia (por decidir)."}
+   ],
+   table:{ title:"Ruta de Leonor · Verbier → Mandelieu", rows:[
+    ["15:00","Verbier","Bajar a Le Châble (≈ 20 min), dirección Sembrancher y Grand-Saint-Bernard (E27)"],
+    ["16:05","Túnel del Gran San Bernardo","Frontera Suiza → Italia, peaje. Sube a ≈ 1.900 m: neumáticos de invierno y cadenas"],
+    ["16:50","Aosta","A5 dirección Torino; en Turín, A6 dirección Savona"],
+    ["18:50","Savona","A10 dirección Ventimiglia por la costa. Buen sitio para gasolina"],
+    ["20:15","Ventimiglia","A8 dirección Niza / Cannes, salida Mandelieu-la-Napoule"],
+    ["20:45","Mandelieu","En casa. ¡Avisa cuando llegues!"]
+   ]}}
+];
+
+const HOTELS = [
+  {d:"17 → 18 dic", h:"Château de la Dame Blanche", p:"Geneuille, junto a Besanzón · castillo del siglo XIX en un parque", map:"Château de la Dame Blanche, Geneuille"},
+  {d:"18 → 19 dic", h:"Domaine du Landsberg", p:"Barr, a los pies del Mont Sainte-Odile · check-in desde las 17:00", map:"Domaine du Landsberg, Barr"},
+  {d:"19 → 21 dic", h:"Kirchers Park & Wellnesshotel", p:"Endingen am Kaiserstuhl · spa y base para Europa-Park", map:"Kirchers Park Hotel, Endingen am Kaiserstuhl"},
+  {d:"21 → 23 dic", h:"Verbier (por reservar)", p:"Para Julius, Max y Eva · Les Chamois o Mirabeau", map:"Verbier"}
+];
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const link = (href, icon, label) => `<a href="${esc(href)}" target="_blank" rel="noopener">${ICON[icon]}${esc(label)}</a>`;
+
+function stopHTML(s){
+  const L = [];
+  if (s.map) L.push(link(MAP(s.map),'pin','Google Maps'));
+  if (s.route) L.push(link(ROUTE(s.route),'car','Ruta'));
+  if (s.ig) L.push(link(IG(s.ig),'ig','#'+s.ig));
+  if (s.web) L.push(link(s.web,'web','Web'));
+  if (s.tel) L.push(`<a href="tel:${esc(s.tel.replace(/\s/g,''))}">${ICON.tel}${esc(s.tel)}</a>`);
+  return `<li class="stop"><div class="time">${esc(s.t)}</div><div class="card ${s.k||''}">
+    ${s.tag?`<span class="tag">${esc(s.tag)}</span>`:''}<h3>${esc(s.h)}</h3>${s.p?`<p>${esc(s.p)}</p>`:''}
+    ${L.length?`<div class="links">${L.join('')}</div>`:''}</div></li>`;
+}
+
+document.getElementById('nav').innerHTML = DAYS.map((d,i)=>`<a href="#${d.id}"><b>${i+1}</b>${esc(d.date.split(' ')[0])} ${esc(d.date.split(' ')[1])}</a>`).join('');
+document.getElementById('days').innerHTML = DAYS.map((d,i)=>`
+  <section class="day" id="${d.id}">
+    <div class="banner">${ART[d.art]}<div class="cap"><div class="num">Día ${i+1} · ${esc(d.date)}</div><h2>${esc(d.title)}</h2></div></div>
+    <div class="daybar"><span class="sum">${esc(d.sum)}</span>${link(ROUTE(d.route),'car','Ruta del día en Google Maps').replace('<a ','<a class="btn" ')}</div>
+    <ul class="timeline">${d.stops.map(stopHTML).join('')}</ul>
+    ${d.table?`<div class="route"><h3>${esc(d.table.title)}</h3><table>${d.table.rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('')}</table></div>`:''}
+  </section>`).join('');
+document.getElementById('hotels').innerHTML = HOTELS.map(h=>`<div class="hotel"><div class="d">${esc(h.d)}</div><h3>${esc(h.h)}</h3><p>${esc(h.p)}</p><div class="links">${link(MAP(h.map),'pin','Google Maps')}</div></div>`).join('');
+
+/* countdown */
+(function(){
+  const el = document.getElementById('countdown');
+  const start = new Date('2026-12-17T09:00:00+01:00');
+  const days = Math.ceil((start - Date.now()) / 864e5);
+  el.innerHTML = days > 1 ? `Faltan <b>${days}</b> días` : days === 1 ? '¡Mañana salimos!' : (Date.now() < new Date('2026-12-22') ? '¡En camino!' : 'Hasta la próxima');
+})();
+
+/* snow */
+(function(){
+  const s = document.getElementById('snow'); let h = '';
+  for (let i=0;i<46;i++){ const sz = (Math.random()*3+1.5).toFixed(1); h += `<i style="left:${(Math.random()*100).toFixed(1)}%;width:${sz}px;height:${sz}px;animation-duration:${(Math.random()*10+9).toFixed(1)}s;animation-delay:-${(Math.random()*18).toFixed(1)}s;opacity:${(Math.random()*.5+.25).toFixed(2)}"></i>`; }
+  s.innerHTML = h;
+})();
+document.getElementById('upd').textContent = 'Actualizado: 30-11-2026';
+</script>
+</body>
+</html>
