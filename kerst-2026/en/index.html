@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Christmas in Alsace · 17–21 Dec 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../app.css">
+</head>
+<body>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<header class="hero">
+  <div class="inner">
+    <div class="kicker" data-ui="kicker"></div>
+    <h1 data-ui="h1"></h1>
+    <p class="lede" data-ui="lede"></p>
+    <div class="facts">
+      <span class="fact" data-ui="facts.0"></span>
+      <span class="fact" data-ui="facts.1"></span>
+      <span class="fact" id="countdown"></span>
+    </div>
+  </div>
+</header>
+<nav class="days"><div class="in"><span id="nav" style="display:contents"></span><a id="langsw" class="lang" href="#"></a></div></nav>
+<main>
+  <div id="days"></div>
+  <h2 class="sec" data-ui="hotelsTitle"></h2>
+  <p class="secsub" data-ui="hotelsSub"></p>
+  <div class="hotels" id="hotels"></div>
+</main>
+<footer><span data-ui="footer"></span> <span id="upd"></span></footer>
+<script src="../data.en.js"></script>
+<script src="../app.js"></script>
+<script src="../lang.js"></script>
+</body>
+</html>
