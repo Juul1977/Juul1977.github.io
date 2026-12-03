@@ -12,14 +12,14 @@ const UI = {
   footer: "Programme for the group · Driving times are estimates (no traffic); open the route in Google Maps for live times.<br>Original illustrations.",
   updated: "Updated: {d}"
 };
-const UPDATED = "2026-11-30";
+const UPDATED = "2026-12-03";
 const DAYS = [
  { id:"thu-17", date:"Thursday 17 Dec", title:"From the Mediterranean to Franche-Comté", art:"rhone",
    sum:"≈ 8 h on the road, with a lunch stop in the Rhône valley",
-   route:["Mandelieu-la-Napoule, France","Château de Massillan, Uchaux","Château de la Dame Blanche, Geneuille"],
+   route:["Mandelieu-la-Napoule, France","Château des Fines Roches, Châteauneuf-du-Pape","Château de la Dame Blanche, Geneuille"],
    stops:[
     {t:"09:00", k:"drive", h:"Leave Mandelieu", p:"North on the A8 and A7, ≈ 3 h to the Rhône valley."},
-    {t:"13:00", tag:"Lunch · to be chosen", h:"Château de Massillan or Château de Fontager", p:"Massillan has been requested for 7; if they don't confirm, the alternative.", map:"Château de Massillan, Uchaux", ig:"chateaudemassillan"},
+    {t:"13:00", tag:"Lunch · table held", h:"Château des Fines Roches", p:"Châteauneuf-du-Pape, among the vineyards. Table for 7 at 13:00; final once we give a card and phone number.", map:"Château des Fines Roches, Châteauneuf-du-Pape", tel:"+33 4 90 83 70 23", web:"https://chateaufinesroches.com/"},
     {t:"15:00", k:"drive", h:"On to Geneuille", p:"≈ 4 h via the A7 and A36, past Lyon and Besançon."},
     {t:"20:00", k:"hi", tag:"Dinner at the château", h:"Château de la Dame Blanche", p:"Simple à la carte dinner for 7. Night in 1 Prestige + 2 Charme rooms (with an extra bed).", map:"Château de la Dame Blanche, Geneuille", tel:"+33 3 81 57 64 64", ig:"chateaudeladameblanche"}
    ]},

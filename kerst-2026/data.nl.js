@@ -12,14 +12,14 @@ const UI = {
   footer: "Programma voor de groep · Reistijden zijn schattingen (zonder verkeer); open de route in Google Maps voor de actuele tijd.<br>Eigen illustraties.",
   updated: "Bijgewerkt: {d}"
 };
-const UPDATED = "2026-11-30";
+const UPDATED = "2026-12-03";
 const DAYS = [
  { id:"do-17", date:"Donderdag 17 dec", title:"Van de Middellandse Zee naar de Franche-Comté", art:"rhone",
    sum:"≈ 8 uur rijden, met een lunchstop in het Rhônedal",
-   route:["Mandelieu-la-Napoule, France","Château de Massillan, Uchaux","Château de la Dame Blanche, Geneuille"],
+   route:["Mandelieu-la-Napoule, France","Château des Fines Roches, Châteauneuf-du-Pape","Château de la Dame Blanche, Geneuille"],
    stops:[
     {t:"09:00", k:"drive", h:"Vertrek uit Mandelieu", p:"A8 en A7 naar het noorden, ≈ 3 uur tot het Rhônedal."},
-    {t:"13:00", tag:"Lunch · nog kiezen", h:"Château de Massillan of Château de Fontager", p:"Massillan is aangevraagd voor 7 personen; bevestigen ze niet, dan het alternatief.", map:"Château de Massillan, Uchaux", ig:"chateaudemassillan"},
+    {t:"13:00", tag:"Lunch · tafel vastgehouden", h:"Château des Fines Roches", p:"Châteauneuf-du-Pape, tussen de wijngaarden. Tafel voor 7 om 13:00; definitief zodra creditcard en telefoonnummer zijn doorgegeven.", map:"Château des Fines Roches, Châteauneuf-du-Pape", tel:"+33 4 90 83 70 23", web:"https://chateaufinesroches.com/"},
     {t:"15:00", k:"drive", h:"Door naar Geneuille", p:"≈ 4 uur via de A7 en A36, langs Lyon en Besançon."},
     {t:"20:00", k:"hi", tag:"Diner op het kasteel", h:"Château de la Dame Blanche", p:"Eenvoudig à la carte diner voor 7. Overnachting in 1 Prestige + 2 Charme (met extra bed).", map:"Château de la Dame Blanche, Geneuille", tel:"+33 3 81 57 64 64", ig:"chateaudeladameblanche"}
    ]},
