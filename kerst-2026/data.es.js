@@ -5,23 +5,23 @@ const UI = {
   kicker: "17 — 21 diciembre 2026",
   h1: "Navidad<br>en <em>Alsacia</em>",
   lede: "Castillos, casas de entramado, mercados navideños a la luz de las velas, un día en Europa-Park y fondue a 1.722 metros en Verbier.",
-  facts: ["<b>7</b> personas · <b>9</b> desde el sábado (Hanna y Max)", "<b>5</b> días · <b>4</b> hoteles"],
+  facts: ["<b>6</b> personas el jueves · <b>8</b> el viernes · <b>9</b> desde el sábado (Hanna y Max)", "<b>5</b> días · <b>4</b> hoteles"],
   countdown: {many: "Faltan <b>{n}</b> días", one: "¡Mañana salimos!", during: "¡En camino!", after: "Hasta la próxima"},
   day: "Día", routeDay: "Ruta del día en Google Maps", maps: "Google Maps", route: "Ruta", web: "Web",
   hotelsTitle: "Dónde dormimos", hotelsSub: "Cuatro hoteles, del Franco Condado a la Selva Negra.",
   footer: "Programa para el grupo · Tiempos de viaje aproximados (sin tráfico); abre la ruta en Google Maps para el tiempo real.<br>Ilustraciones originales.",
   updated: "Actualizado: {d}"
 };
-const UPDATED = "2026-12-03";
+const UPDATED = "2026-12-04";
 const DAYS = [
  { id:"jue-17", date:"Jueves 17 dic", title:"Del Mediterráneo al Franco Condado", art:"rhone",
    sum:"≈ 8 h al volante, con parada para comer en el valle del Ródano",
    route:["Mandelieu-la-Napoule, France","Château des Fines Roches, Châteauneuf-du-Pape","Château de la Dame Blanche, Geneuille"],
    stops:[
     {t:"09:00", k:"drive", h:"Salida de Mandelieu", p:"A8 y A7 hacia el norte, ≈ 3 h hasta el valle del Ródano."},
-    {t:"13:00", tag:"Comida · mesa reservada", h:"Château des Fines Roches", p:"Châteauneuf-du-Pape, entre viñedos. Mesa para 7 a las 13:00; definitiva en cuanto demos la tarjeta y el teléfono.", map:"Château des Fines Roches, Châteauneuf-du-Pape", tel:"+33 4 90 83 70 23", web:"https://chateaufinesroches.com/"},
+    {t:"13:00", tag:"Comida · mesa reservada", h:"Château des Fines Roches", p:"Châteauneuf-du-Pape, entre viñedos. Mesa para 6 a las 13:00; definitiva en cuanto demos la tarjeta y el teléfono.", map:"Château des Fines Roches, Châteauneuf-du-Pape", tel:"+33 4 90 83 70 23", web:"https://chateaufinesroches.com/"},
     {t:"15:00", k:"drive", h:"Hacia Geneuille", p:"≈ 4 h por la A7 y la A36, pasando Lyon y Besanzón."},
-    {t:"20:00", k:"hi", tag:"Cena en el castillo", h:"Château de la Dame Blanche", p:"Cena sencilla a la carta para 7. Noche en 1 Prestige + 2 Charme (con cama supletoria).", map:"Château de la Dame Blanche, Geneuille", tel:"+33 3 81 57 64 64", ig:"chateaudeladameblanche"}
+    {t:"20:00", k:"hi", tag:"Cena en el castillo", h:"Château de la Dame Blanche", p:"Cena sencilla a la carta para 6. Noche en 1 Prestige + 2 Charme (con cama supletoria).", map:"Château de la Dame Blanche, Geneuille", tel:"+33 3 81 57 64 64", ig:"chateaudeladameblanche"}
    ]},
  { id:"vie-18", date:"Viernes 18 dic", title:"Riquewihr y Estrasburgo de noche", art:"strasbourg",
    sum:"El pueblo más bonito de Alsacia y la capital de la Navidad",
@@ -29,11 +29,11 @@ const DAYS = [
    stops:[
     {t:"08:00", k:"drive", h:"Desayuno y salida", p:"≈ 2 h hasta Riquewihr."},
     {t:"10:00", tag:"Paseo", h:"Riquewihr", p:"Casas de entramado, la puerta del Dolder y el mercado navideño entre viñedos.", map:"Dolder, Riquewihr", ig:"riquewihr"},
-    {t:"12:00", tag:"Comida", h:"À la Couronne", p:"13 rue de la Couronne · tarte flambée. Servicio continuo: si no hay reserva, se va sin más.", map:"À la Couronne, 13 rue de la Couronne, Riquewihr", tel:"+33 3 89 49 02 12"},
+    {t:"12:00", tag:"Comida", h:"À la Couronne", p:"13 rue de la Couronne · tarte flambée, 8 personas. Servicio continuo: si no hay reserva, se va sin más.", map:"À la Couronne, 13 rue de la Couronne, Riquewihr", tel:"+33 3 89 49 02 12"},
     {t:"12:50", k:"drive", h:"Rumbo a Estrasburgo", p:"≈ 1 h. Aparcar cerca de la catedral."},
     {t:"14:00", k:"hi", tag:"En barco", h:"Batorama · Red Tour", p:"14:00–15:15 por la Petite France y el barrio europeo. Embarque: Place du Marché aux Poissons.", map:"Batorama, Place du Marché aux Poissons, Strasbourg", ig:"batorama"},
     {t:"15:00", tag:"Mercados", h:"Christkindelsmärik", p:"Catedral, Place Kléber y el gran abeto. Las luces se encienden hacia las 16:45.", map:"Place Kléber, Strasbourg", ig:"christkindelsmarik"},
-    {t:"18:30", tag:"Cena · confirmado 18:30", h:"Chez Yvonne", p:"10 rue du Sanglier · la choucroute clásica de Estrasburgo.", map:"Chez Yvonne, 10 rue du Sanglier, Strasbourg", ig:"strasbourg"},
+    {t:"18:30", tag:"Cena · 18:30 · 8 personas", h:"Chez Yvonne", p:"10 rue du Sanglier · la choucroute clásica de Estrasburgo.", map:"Chez Yvonne, 10 rue du Sanglier, Strasbourg", ig:"strasbourg"},
     {t:"20:30", k:"drive", h:"A Barr · Domaine du Landsberg", p:"≈ 40 min por la A35."}
    ]},
  { id:"sab-19", date:"Sábado 19 dic", title:"Colmar, Kaysersberg y la Selva Negra", art:"colmar",

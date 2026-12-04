@@ -5,23 +5,23 @@ const UI = {
   kicker: "17 — 21 december 2026",
   h1: "Kerst<br>in de <em>Elzas</em>",
   lede: "Kastelen, vakwerkhuizen, kerstmarkten bij kaarslicht, een dag Europa-Park en fondue op 1.722 meter in Verbier.",
-  facts: ["<b>7</b> personen · <b>9</b> vanaf zaterdag (Hanna en Max)", "<b>5</b> dagen · <b>4</b> hotels"],
+  facts: ["<b>6</b> personen op donderdag · <b>8</b> op vrijdag · <b>9</b> vanaf zaterdag (Hanna en Max)", "<b>5</b> dagen · <b>4</b> hotels"],
   countdown: {many: "Nog <b>{n}</b> dagen", one: "Morgen vertrekken we!", during: "Onderweg!", after: "Tot de volgende keer"},
   day: "Dag", routeDay: "Route van de dag in Google Maps", maps: "Google Maps", route: "Route", web: "Website",
   hotelsTitle: "Waar we slapen", hotelsSub: "Vier hotels, van de Franche-Comté tot het Zwarte Woud.",
   footer: "Programma voor de groep · Reistijden zijn schattingen (zonder verkeer); open de route in Google Maps voor de actuele tijd.<br>Eigen illustraties.",
   updated: "Bijgewerkt: {d}"
 };
-const UPDATED = "2026-12-03";
+const UPDATED = "2026-12-04";
 const DAYS = [
  { id:"do-17", date:"Donderdag 17 dec", title:"Van de Middellandse Zee naar de Franche-Comté", art:"rhone",
    sum:"≈ 8 uur rijden, met een lunchstop in het Rhônedal",
    route:["Mandelieu-la-Napoule, France","Château des Fines Roches, Châteauneuf-du-Pape","Château de la Dame Blanche, Geneuille"],
    stops:[
     {t:"09:00", k:"drive", h:"Vertrek uit Mandelieu", p:"A8 en A7 naar het noorden, ≈ 3 uur tot het Rhônedal."},
-    {t:"13:00", tag:"Lunch · tafel vastgehouden", h:"Château des Fines Roches", p:"Châteauneuf-du-Pape, tussen de wijngaarden. Tafel voor 7 om 13:00; definitief zodra creditcard en telefoonnummer zijn doorgegeven.", map:"Château des Fines Roches, Châteauneuf-du-Pape", tel:"+33 4 90 83 70 23", web:"https://chateaufinesroches.com/"},
+    {t:"13:00", tag:"Lunch · tafel vastgehouden", h:"Château des Fines Roches", p:"Châteauneuf-du-Pape, tussen de wijngaarden. Tafel voor 6 om 13:00; definitief zodra creditcard en telefoonnummer zijn doorgegeven.", map:"Château des Fines Roches, Châteauneuf-du-Pape", tel:"+33 4 90 83 70 23", web:"https://chateaufinesroches.com/"},
     {t:"15:00", k:"drive", h:"Door naar Geneuille", p:"≈ 4 uur via de A7 en A36, langs Lyon en Besançon."},
-    {t:"20:00", k:"hi", tag:"Diner op het kasteel", h:"Château de la Dame Blanche", p:"Eenvoudig à la carte diner voor 7. Overnachting in 1 Prestige + 2 Charme (met extra bed).", map:"Château de la Dame Blanche, Geneuille", tel:"+33 3 81 57 64 64", ig:"chateaudeladameblanche"}
+    {t:"20:00", k:"hi", tag:"Diner op het kasteel", h:"Château de la Dame Blanche", p:"Eenvoudig à la carte diner voor 6. Overnachting in 1 Prestige + 2 Charme (met extra bed).", map:"Château de la Dame Blanche, Geneuille", tel:"+33 3 81 57 64 64", ig:"chateaudeladameblanche"}
    ]},
  { id:"vr-18", date:"Vrijdag 18 dec", title:"Riquewihr en Straatsburg bij avond", art:"strasbourg",
    sum:"Het mooiste dorp van de Elzas en de kersthoofdstad",
@@ -29,11 +29,11 @@ const DAYS = [
    stops:[
     {t:"08:00", k:"drive", h:"Ontbijt en vertrek", p:"≈ 2 uur naar Riquewihr."},
     {t:"10:00", tag:"Wandelen", h:"Riquewihr", p:"Vakwerkhuizen, de Dolder-poort en de kerstmarkt tussen de wijngaarden.", map:"Dolder, Riquewihr", ig:"riquewihr"},
-    {t:"12:00", tag:"Lunch", h:"À la Couronne", p:"13 rue de la Couronne · tarte flambée. Doorlopend open: zonder reservering gewoon binnenlopen.", map:"À la Couronne, 13 rue de la Couronne, Riquewihr", tel:"+33 3 89 49 02 12"},
+    {t:"12:00", tag:"Lunch", h:"À la Couronne", p:"13 rue de la Couronne · tarte flambée, 8 personen. Doorlopend open: zonder reservering gewoon binnenlopen.", map:"À la Couronne, 13 rue de la Couronne, Riquewihr", tel:"+33 3 89 49 02 12"},
     {t:"12:50", k:"drive", h:"Naar Straatsburg", p:"≈ 1 uur. Parkeren bij de kathedraal."},
     {t:"14:00", k:"hi", tag:"Rondvaart", h:"Batorama · Red Tour", p:"14:00–15:15 door Petite France en de Europese wijk. Instappen: Place du Marché aux Poissons.", map:"Batorama, Place du Marché aux Poissons, Strasbourg", ig:"batorama"},
     {t:"15:00", tag:"Kerstmarkten", h:"Christkindelsmärik", p:"Kathedraal, Place Kléber en de grote kerstboom. De lichtjes gaan rond 16:45 aan.", map:"Place Kléber, Strasbourg", ig:"christkindelsmarik"},
-    {t:"18:30", tag:"Diner · bevestigd 18:30", h:"Chez Yvonne", p:"10 rue du Sanglier · de klassieke choucroute van Straatsburg.", map:"Chez Yvonne, 10 rue du Sanglier, Strasbourg", ig:"strasbourg"},
+    {t:"18:30", tag:"Diner · 18:30 · 8 personen", h:"Chez Yvonne", p:"10 rue du Sanglier · de klassieke choucroute van Straatsburg.", map:"Chez Yvonne, 10 rue du Sanglier, Strasbourg", ig:"strasbourg"},
     {t:"20:30", k:"drive", h:"Naar Barr · Domaine du Landsberg", p:"≈ 40 min via de A35."}
    ]},
  { id:"za-19", date:"Zaterdag 19 dec", title:"Colmar, Kaysersberg en het Zwarte Woud", art:"colmar",
